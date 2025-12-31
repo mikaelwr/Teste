@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #0f0f0f;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #00ff00;
+}
+
+.key-box {
+    font-size: 24px;
+    font-weight: bold;
+    background: #222;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    min-width: 280px;
+    display: inline-block;
+    border: 2px solid #00ff00;
+    color: #00ff00;
+}
+
+.ui-btn {
+    background-color: #00aa00;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.ui-btn:hover {
+    background-color: #008800;
+}
+
+.back-btn {
+    background-color: #444;
+}
+
+.back-btn:hover {
+    background-color: #222;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.xbox-logo {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
